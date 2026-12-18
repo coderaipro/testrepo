@@ -3,3 +3,5 @@ console.log('my first code');
 // git init
 
 console.log('vikash');
+
+console.info('vikash');
